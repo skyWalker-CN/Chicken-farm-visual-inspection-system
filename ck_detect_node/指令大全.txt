@@ -1,0 +1,5 @@
+# 实时检测
+python detect.py --live --camera-id 0
+
+# 批量检测
+python detect.py --batch-dir "C:\Users\homes\Desktop\chicken\test_data"

@@ -1,0 +1,61 @@
+# -- coding: utf-8 --
+name: "ObjectDetectionNet"
+
+layer {
+  name: "data"
+  type: "Input"
+  top: "data"
+  input_param { shape: { dim: 1 dim: 3 dim: 224 dim: 224 } }
+}
+
+layer {
+  name: "conv1"
+  type: "Convolution"
+  bottom: "data"
+  top: "conv1"
+  convolution_param {
+    num_output: 64
+    kernel_size: 3
+    stride: 1
+  }
+}
+
+# 添加更多卷积层、池化层、归一化层等...
+
+layer {
+  name: "bbox_pred"
+  type: "Convolution"
+  bottom: "convN"  # 假设这里是卷积层的输出
+  top: "bbox_pred"
+  convolution_param {
+    num_output: 4  # 用于边界框坐标回归的输出通道数
+    kernel_size: 3
+    stride: 1
+  }
+}
+
+layer {
+  name: "cls_pred"
+  type: "Convolution"
+  bottom: "convN"  # 假设这里是卷积层的输出
+  top: "cls_pred"
+  convolution_param {
+    num_output: 21  # 类别数量加1（通常包括背景类）
+    kernel_size: 3
+    stride: 1
+  }
+}
+
+layer {
+  name: "detection"
+  type: "DetectionOutput"
+  bottom: "bbox_pred"
+  bottom: "cls_pred"
+  top: "detection"
+  detection_output_param {
+    num_classes: 20  # 类别数量
+    num_box: 5       # 每个位置的边界框数量
+    confidence_threshold: 0.5  # 置信度阈值
+    nms_threshold: 0.45        # 非极大值抑制阈值
+  }
+}

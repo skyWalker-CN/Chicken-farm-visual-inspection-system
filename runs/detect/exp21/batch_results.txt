@@ -1,0 +1,29 @@
+path	frames	boxes	class_counts
+C:\Users\homes\Desktop\chicken\test_data\10.jpg	1	11	ck:3, egg:8
+C:\Users\homes\Desktop\chicken\test_data\11.jpg	1	7	ck:3, egg:4
+C:\Users\homes\Desktop\chicken\test_data\12.jpg	1	7	ck:3, egg:4
+C:\Users\homes\Desktop\chicken\test_data\13.jpg	1	9	ck:3, egg:6
+C:\Users\homes\Desktop\chicken\test_data\14.jpg	1	10	ck:10
+C:\Users\homes\Desktop\chicken\test_data\15.jpg	1	7	ck:7
+C:\Users\homes\Desktop\chicken\test_data\16.jpg	1	10	ck:10
+C:\Users\homes\Desktop\chicken\test_data\17.jpg	1	10	ck:10
+C:\Users\homes\Desktop\chicken\test_data\18.jpg	1	3	ck:3
+C:\Users\homes\Desktop\chicken\test_data\19.jpg	1	5	ck:5
+C:\Users\homes\Desktop\chicken\test_data\20.jpg	1	6	ck:6
+C:\Users\homes\Desktop\chicken\test_data\21.jpg	1	13	ck:13
+C:\Users\homes\Desktop\chicken\test_data\22.jpg	1	8	ck:8
+C:\Users\homes\Desktop\chicken\test_data\23.jpg	1	5	ck:5
+C:\Users\homes\Desktop\chicken\test_data\24.jpg	1	8	ck:8
+C:\Users\homes\Desktop\chicken\test_data\25.jpg	1	5	ck:5
+C:\Users\homes\Desktop\chicken\test_data\26.jpg	1	2	ck:2
+C:\Users\homes\Desktop\chicken\test_data\27.jpg	1	2	ck:2
+C:\Users\homes\Desktop\chicken\test_data\28.jpg	1	3	ck:3
+C:\Users\homes\Desktop\chicken\test_data\4.jpg	1	8	egg:8
+C:\Users\homes\Desktop\chicken\test_data\5.jpg	1	12	ck:5, egg:7
+C:\Users\homes\Desktop\chicken\test_data\6.jpg	1	13	ck:4, egg:9
+C:\Users\homes\Desktop\chicken\test_data\7.jpg	1	13	ck:5, egg:8
+C:\Users\homes\Desktop\chicken\test_data\8.jpg	1	12	ck:4, egg:8
+C:\Users\homes\Desktop\chicken\test_data\9.jpg	1	11	ck:3, egg:8
+C:\Users\homes\Desktop\chicken\test_data\1.mp4	1231	17886	ck:5773, egg:12113
+C:\Users\homes\Desktop\chicken\test_data\2.mp4	1352	5939	ck:5784, egg:155
+C:\Users\homes\Desktop\chicken\test_data\3.mp4	1229	13501	ck:2672, egg:10829
